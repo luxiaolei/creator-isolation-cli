@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Local runtime state & credentials (never commit real accounts)
+accounts.json
+.profiles/
+data/
+*.lock

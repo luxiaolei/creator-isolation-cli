@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "global_rules": {
+    "lock_file": "data/creator_browser.lock",
+    "mismatch_exit_code": 2,
+    "cleanup_space_policy": "ephemeral_context_close",
+    "cross_interaction_policy": "FORBIDDEN_NO_MUTUAL_FOLLOW_LIKE_COMMENT",
+    "max_daily_posts_per_account": 1,
+    "require_aigc_compliance_check": true,
+    "metrics_output_dir": "data/metrics",
+    "driver_command": [
+      "npx",
+      "playwright",
+      "test",
+      "--payload={payload_json}"
+    ]
+  },
+  "accounts": {
+    "brand_alpha": {
+      "account_key": "brand_alpha",
+      "platform": "douyin",
+      "channel_group": "Brand Flagship Vertical",
+      "profile_id": "Profile_Alpha_01",
+      "user_data_dir": ".profiles/brand_alpha",
+      "session_label": "iso-brand-alpha",
+      "expected_creator_id": "creator_alpha_1001",
+      "expected_nickname": "Alpha Demo Studio",
+      "status": "active",
+      "default_schedule_slot": "19:00",
+      "aigc_default": true,
+      "notes": "Isolated browser profile for Brand Alpha. Cross-account follow/like/comment is strictly prohibited."
+    },
+    "studio_beta": {
+      "account_key": "studio_beta",
+      "platform": "tiktok",
+      "channel_group": "Product Reels Vertical",
+      "profile_id": "Profile_Beta_02",
+      "user_data_dir": ".profiles/studio_beta",
+      "session_label": "iso-studio-beta",
+      "expected_creator_id": null,
+      "expected_nickname": null,
+      "status": "pending_qr_login",
+      "default_schedule_slot": "20:30",
+      "aigc_default": true,
+      "notes": "Dedicated isolated profile awaiting manual QR sign-in and expected_creator_id binding before activation."
+    }
+  }
+}
